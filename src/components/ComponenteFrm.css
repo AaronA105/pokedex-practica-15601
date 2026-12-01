@@ -1,0 +1,196 @@
+
+/* ===== CONTENEDOR DE LA GALERIA ===== */
+
+.App .galeria-container {
+  background: linear-gradient(145deg, #1c0808, #350909);
+  border: 2px solid #b30000;
+  border-radius: 18px;
+
+  max-width: 750px;
+  margin: 30px auto;
+  padding: 30px 20px;
+  box-sizing: border-box;
+
+  box-shadow:
+    0 0 15px rgba(255, 0, 0, 0.4),
+    inset 0 0 20px rgba(255, 0, 0, 0.1);
+
+  animation: aparecerGaleria 0.5s ease;
+}
+
+/* ===== TITULO DE LA GALERIA ===== */
+
+.App .galeria-container h2 {
+  color: #ffffff;
+  font-size: 28px;
+  margin: 0 0 25px;
+
+  text-shadow:
+    0 0 10px #ff0000,
+    0 0 20px #cc0000;
+}
+
+/* ===== CONTENEDOR DEL SLIDER ===== */
+
+.App .slider-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+/* ===== CONTENEDOR DE LA IMAGEN ===== */
+
+.App .slide-content {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ===== IMAGEN PRINCIPAL ===== */
+
+.App .slide-image {
+  display: block;
+  width: 100%;
+  max-width: 550px;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+
+  border-radius: 12px;
+  border: 2px solid #ff3030;
+
+  box-shadow:
+    0 0 15px rgba(255, 0, 0, 0.5),
+    0 0 30px rgba(150, 0, 0, 0.3);
+
+  transition: box-shadow 0.3s ease;
+}
+
+/* ===== EFECTO SOBRE LA IMAGEN ===== */
+
+.App .slide-image:hover {
+  box-shadow:
+    0 0 20px rgba(255, 0, 0, 0.8),
+    0 0 40px rgba(255, 0, 0, 0.4);
+}
+
+/* ===== BOTONES DE NAVEGACION ===== */
+
+.App .galeria-container .slider-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+  width: 45px;
+  height: 45px;
+  padding: 0;
+
+  background: #8b0000;
+  color: white;
+  border: 2px solid #ff3333;
+  border-radius: 50%;
+
+  font-size: 22px;
+  font-weight: bold;
+  cursor: pointer;
+
+  box-shadow: 0 0 12px rgba(255, 0, 0, 0.6);
+
+  transition: all 0.3s ease;
+}
+
+/* ===== EFECTO SOBRE LAS FLECHAS ===== */
+
+.App .galeria-container .slider-btn:hover {
+  background: #ff0000;
+  transform: scale(1.12);
+
+  box-shadow:
+    0 0 15px #ff0000,
+    0 0 30px #cc0000;
+}
+
+/* ===== EFECTO AL PRESIONAR ===== */
+
+.App .galeria-container .slider-btn:active {
+  transform: scale(0.95);
+}
+
+/* ===== CONTADOR DE IMAGENES ===== */
+
+.App .galeria-container .slide-caption {
+  background: rgba(70, 0, 0, 0.8);
+  color: #ffffff;
+
+  font-size: 15px;
+  margin: 18px 0 0;
+  padding: 8px 18px;
+
+  border: 1px solid #a82222;
+  border-radius: 20px;
+
+  text-shadow: 0 0 5px #ff0000;
+  box-shadow: 0 0 10px rgba(255, 0, 0, 0.2);
+
+  animation: none;
+}
+
+/* ===== ANIMACION DE ENTRADA ===== */
+
+@keyframes aparecerGaleria {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===== ADAPTACION A CELULARES ===== */
+
+@media (max-width: 600px) {
+  .App .galeria-container {
+    padding: 20px 10px;
+  }
+
+  .App .galeria-container h2 {
+    font-size: 22px;
+  }
+
+  .App .slider-wrapper {
+    gap: 6px;
+  }
+
+  .App .galeria-container .slider-btn {
+    width: 32px;
+    height: 32px;
+    font-size: 16px;
+  }
+
+  .App .slide-image {
+    border-radius: 8px;
+  }
+
+  .App .galeria-container .slide-caption {
+    font-size: 12px;
+  }
+}
+
+/* ===== ACCESIBILIDAD ===== */
+
+@media (prefers-reduced-motion: reduce) {
+  .App .galeria-container {
+    animation: none;
+  }
+
+  .App .slide-image,
+  .App .galeria-container .slider-btn {
+    transition: none;
+  }
+}

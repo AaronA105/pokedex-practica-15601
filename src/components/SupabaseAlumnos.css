@@ -1,0 +1,286 @@
+
+/* ===== CONTENEDOR PRINCIPAL ===== */
+
+.App .supabase-container {
+  width: 100%;
+  max-width: 850px;
+  box-sizing: border-box;
+  margin: 35px auto;
+  padding: 30px;
+
+  background: linear-gradient(
+    145deg,
+    #270707,
+    #100505,
+    #300909
+  );
+
+  border: 2px solid #b30000;
+  border-radius: 18px;
+
+  box-shadow:
+    0 0 18px rgba(255, 0, 0, 0.4),
+    inset 0 0 20px rgba(255, 0, 0, 0.08);
+
+  color: white;
+  text-align: center;
+
+  animation: aparecerSupabase 0.5s ease;
+}
+
+/* ===== TITULO ===== */
+
+.App .supabase-container h2 {
+  color: #ffffff;
+  font-size: 28px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin: 0 0 25px;
+
+  text-shadow:
+    0 0 10px #ff0000,
+    0 0 22px #cc0000;
+}
+
+/* ===== SUBTITULOS ===== */
+
+.App .supabase-container h3 {
+  color: #ffffff;
+  font-size: 20px;
+  margin: 20px 0;
+  text-shadow: 0 0 8px #ff0000;
+}
+
+/* ===== FORMULARIO DE LOGIN ===== */
+
+.App .supabase-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 25px;
+
+  background: rgba(0, 0, 0, 0.4);
+  border: 1px solid #822222;
+  border-radius: 12px;
+}
+
+/* ===== ETIQUETAS ===== */
+
+.App .supabase-container label {
+  display: block;
+  text-align: left;
+  color: #eeeeee;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+/* ===== CAMPOS DE TEXTO ===== */
+
+.App .supabase-container input {
+  width: 100%;
+  box-sizing: border-box;
+
+  padding: 13px;
+  font-size: 15px;
+
+  background: #180808;
+  color: #ffffff;
+
+  border: 1px solid #8b2020;
+  border-radius: 8px;
+
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.App .supabase-container input:focus {
+  border-color: #ff3030;
+  box-shadow: 0 0 12px rgba(255, 0, 0, 0.45);
+}
+
+/* ===== BOTONES ===== */
+
+.App .supabase-container button {
+  background: linear-gradient(
+    135deg,
+    #650000,
+    #df1010,
+    #750000
+  );
+
+  color: white;
+  border: 2px solid #ff3030;
+  border-radius: 10px;
+
+  padding: 12px 25px;
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 1px;
+
+  cursor: pointer;
+  transition: all 0.3s ease;
+
+  box-shadow: 0 0 12px rgba(255, 0, 0, 0.5);
+}
+
+.App .supabase-container button:hover {
+  background: #ff0000;
+  transform: translateY(-2px);
+  box-shadow: 0 0 22px rgba(255, 0, 0, 0.8);
+}
+
+.App .supabase-container button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* ===== SECCION DE ALUMNOS ===== */
+
+.App .supabase-container .supabase-datos {
+  width: 100%;
+  box-sizing: border-box;
+  overflow-x: auto;
+}
+
+/* ===== MENSAJE DE SESION ===== */
+
+.App .supabase-container .supabase-datos > p {
+  font-size: 15px;
+  color: #80efac;
+  text-shadow: none;
+  margin: 15px 0;
+}
+
+/* ===== TABLA ===== */
+
+.App .supabase-container table {
+  width: 100%;
+  min-width: 440px;
+
+  border-collapse: separate;
+  border-spacing: 0;
+
+  margin-top: 25px;
+
+  background: #150707;
+  border: 1px solid #a52a2a;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* ===== ENCABEZADOS ===== */
+
+.App .supabase-container th {
+  background: linear-gradient(
+    90deg,
+    #680000,
+    #a50000
+  );
+
+  color: white;
+  font-size: 15px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+
+  padding: 16px 12px;
+  border-bottom: 2px solid #ff3030;
+}
+
+/* ===== CELDAS ===== */
+
+.App .supabase-container td {
+  color: #ffffff;
+  font-size: 14px;
+  padding: 17px 12px;
+
+  border-bottom: 1px solid #512020;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+/* ===== FILAS ===== */
+
+.App .supabase-container tbody tr {
+  transition: background 0.2s ease;
+}
+
+.App .supabase-container tbody tr:nth-child(even) {
+  background: rgba(255, 0, 0, 0.08);
+}
+
+.App .supabase-container tbody tr:hover {
+  background: rgba(255, 0, 0, 0.18);
+}
+
+.App .supabase-container tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* ===== MENSAJES DE ERROR ===== */
+
+.App .supabase-container p[role="alert"] {
+  color: #ffaaaa;
+  font-size: 14px;
+  padding: 12px;
+
+  background: rgba(180, 0, 0, 0.2);
+  border: 1px solid #ff4444;
+  border-radius: 8px;
+
+  text-shadow: none;
+}
+
+/* ===== ANIMACION ===== */
+
+@keyframes aparecerSupabase {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===== CELULARES ===== */
+
+@media (max-width: 600px) {
+  .App .supabase-container {
+    padding: 18px 12px;
+    margin: 25px auto;
+  }
+
+  .App .supabase-container h2 {
+    font-size: 21px;
+  }
+
+  .App .supabase-container form {
+    padding: 15px;
+  }
+
+  .App .supabase-container th,
+  .App .supabase-container td {
+    font-size: 12px;
+    padding: 12px 8px;
+  }
+}
+
+/* ===== ACCESIBILIDAD ===== */
+
+@media (prefers-reduced-motion: reduce) {
+  .App .supabase-container {
+    animation: none;
+  }
+
+  .App .supabase-container button,
+  .App .supabase-container input,
+  .App .supabase-container tbody tr {
+    transition: none;
+  }
+}

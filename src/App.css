@@ -1,0 +1,124 @@
+
+/* ===== ESTILO GENERAL ===== */
+
+.App {
+  background: radial-gradient(
+    circle at center,
+    #260000 0%,
+    #100000 55%,
+    #050505 100%
+  );
+
+  min-height: 100vh;
+  padding: 60px 20px;
+  box-sizing: border-box;
+  text-align: center;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+/* ===== TITULO PRINCIPAL ===== */
+
+.App h1 {
+  color: #ffffff;
+  font-size: 36px;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  margin-bottom: 45px;
+
+  text-shadow:
+    0 0 8px #ff0000,
+    0 0 18px #ff0000,
+    0 0 35px #cc0000;
+}
+
+/* ===== BOTON ROJO NEON ===== */
+
+.App button {
+  background: linear-gradient(
+    135deg,
+    #550000,
+    #e60000,
+    #7a0000
+  );
+
+  color: #ffffff;
+  border: 2px solid #ff3030;
+  border-radius: 12px;
+
+  padding: 16px 35px;
+  font-size: 16px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 0 10px #ff0000,
+    0 0 25px #a60000,
+    inset 0 0 10px #ff4040;
+
+  transition: all 0.3s ease;
+}
+
+/* ===== EFECTO AL PASAR EL MOUSE ===== */
+
+.App button:hover {
+  background: #ff0000;
+  transform: scale(1.08);
+
+  box-shadow:
+    0 0 15px #ff0000,
+    0 0 35px #ff0000,
+    0 0 60px #cc0000;
+}
+
+/* ===== EFECTO AL PRESIONAR ===== */
+
+.App button:active {
+  transform: scale(0.96);
+}
+
+/* ===== MENSAJES DEL COMPONENTE ===== */
+
+.App p {
+  color: #ffffff;
+  font-size: 20px;
+  margin-top: 20px;
+
+  text-shadow: 0 0 8px #ff0000;
+  animation: aparecer 0.5s ease;
+}
+
+/* ===== ANIMACION DE APARICION ===== */
+
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===== ADAPTACION A CELULARES ===== */
+
+@media (max-width: 600px) {
+  .App h1 {
+    font-size: 24px;
+    letter-spacing: 1px;
+  }
+
+  .App button {
+    font-size: 13px;
+    padding: 14px 20px;
+  }
+
+  .App p {
+    font-size: 16px;
+  }
+}
